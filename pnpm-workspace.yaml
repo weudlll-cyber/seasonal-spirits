@@ -20,4 +20,4 @@ allowBuilds:
 overrides:
   # ESLint 10.13.0 and typescript-eslint 8.71.2 pull minimatch 10.2.6 (GHSA-g3hv-75wg-m249);
   # 11.0.1 is the first fixed release.
-  minimatch@10.2.6: 11.0.1
+  minimatch@10.2.6: 11.0.8
