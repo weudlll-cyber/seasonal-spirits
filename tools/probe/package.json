@@ -11,7 +11,7 @@
     "@seasonal-spirits/game-core": "workspace:*",
     "@seasonal-spirits/protocol": "workspace:*",
     "@seasonal-spirits/server": "workspace:*",
-    "ws": "8.23.0"
+    "ws": "8.23.4"
   },
   "devDependencies": {
     "@types/ws": "8.18.2",
